@@ -1,0 +1,141 @@
+CONECT  100 2747                                                                
+CONECT  130 2694                                                                
+CONECT  497 2756                                                                
+CONECT  498 2756                                                                
+CONECT 1448 2810                                                                
+CONECT 1478 2757                                                                
+CONECT 2694  130 2698 2819 2824                                                 
+CONECT 2694 2832 2839                                                           
+CONECT 2695 2696 2697 2698 2699                                                 
+CONECT 2696 2695                                                                
+CONECT 2697 2695                                                                
+CONECT 2698 2694 2695                                                           
+CONECT 2699 2695 2700                                                           
+CONECT 2700 2699 2701 2702 2703                                                 
+CONECT 2701 2700                                                                
+CONECT 2702 2700                                                                
+CONECT 2703 2700 2704                                                           
+CONECT 2704 2703 2705                                                           
+CONECT 2705 2704 2706 2707                                                      
+CONECT 2706 2705 2711                                                           
+CONECT 2707 2705 2708 2709                                                      
+CONECT 2708 2707                                                                
+CONECT 2709 2707 2710 2711                                                      
+CONECT 2710 2709                                                                
+CONECT 2711 2706 2709 2712                                                      
+CONECT 2712 2711 2713 2722                                                      
+CONECT 2713 2712 2714                                                           
+CONECT 2714 2713 2715                                                           
+CONECT 2715 2714 2716 2722                                                      
+CONECT 2716 2715 2717 2718                                                      
+CONECT 2717 2716                                                                
+CONECT 2718 2716 2719                                                           
+CONECT 2719 2718 2720 2721                                                      
+CONECT 2720 2719                                                                
+CONECT 2721 2719 2722                                                           
+CONECT 2722 2712 2715 2721                                                      
+CONECT 2723 2724 2747                                                           
+CONECT 2724 2723 2745 2746                                                      
+CONECT 2725 2744 2745                                                           
+CONECT 2726 2727 2741 2748                                                      
+CONECT 2727 2726 2728                                                           
+CONECT 2728 2727 2729 2734                                                      
+CONECT 2729 2728 2730 2740                                                      
+CONECT 2730 2729 2741 2742                                                      
+CONECT 2731 2732 2742                                                           
+CONECT 2732 2731 2733 2743                                                      
+CONECT 2733 2732 2745                                                           
+CONECT 2734 2728 2735 2737                                                      
+CONECT 2735 2734 2739 2755                                                      
+CONECT 2736 2737 2753 2754                                                      
+CONECT 2737 2734 2736 2738                                                      
+CONECT 2738 2737 2752                                                           
+CONECT 2739 2735                                                                
+CONECT 2740 2729                                                                
+CONECT 2741 2726 2730 2751                                                      
+CONECT 2742 2730 2731                                                           
+CONECT 2743 2732 2744 2751                                                      
+CONECT 2744 2725 2743                                                           
+CONECT 2745 2724 2725 2733                                                      
+CONECT 2746 2724                                                                
+CONECT 2747  100 2723                                                           
+CONECT 2748 2726 2749                                                           
+CONECT 2749 2748 2750                                                           
+CONECT 2750 2749 2751                                                           
+CONECT 2751 2741 2743 2750                                                      
+CONECT 2752 2738 2753                                                           
+CONECT 2753 2736 2752                                                           
+CONECT 2754 2736 2755                                                           
+CONECT 2755 2735 2754                                                           
+CONECT 2756  497  498                                                           
+CONECT 2757 1478 2759 2877 2878                                                 
+CONECT 2757 2880 2882                                                           
+CONECT 2758 2759 2760 2761 2762                                                 
+CONECT 2759 2757 2758                                                           
+CONECT 2760 2758                                                                
+CONECT 2761 2758                                                                
+CONECT 2762 2758 2763                                                           
+CONECT 2763 2762 2764 2765 2766                                                 
+CONECT 2764 2763                                                                
+CONECT 2765 2763                                                                
+CONECT 2766 2763 2767                                                           
+CONECT 2767 2766 2768                                                           
+CONECT 2768 2767 2769 2770                                                      
+CONECT 2769 2768 2774                                                           
+CONECT 2770 2768 2771 2772                                                      
+CONECT 2771 2770                                                                
+CONECT 2772 2770 2773 2774                                                      
+CONECT 2773 2772                                                                
+CONECT 2774 2769 2772 2775                                                      
+CONECT 2775 2774 2776 2785                                                      
+CONECT 2776 2775 2777                                                           
+CONECT 2777 2776 2778                                                           
+CONECT 2778 2777 2779 2785                                                      
+CONECT 2779 2778 2780 2781                                                      
+CONECT 2780 2779                                                                
+CONECT 2781 2779 2782                                                           
+CONECT 2782 2781 2783 2784                                                      
+CONECT 2783 2782                                                                
+CONECT 2784 2782 2785                                                           
+CONECT 2785 2775 2778 2784                                                      
+CONECT 2786 2787 2810                                                           
+CONECT 2787 2786 2808 2809                                                      
+CONECT 2788 2807 2808                                                           
+CONECT 2789 2790 2804 2811                                                      
+CONECT 2790 2789 2791                                                           
+CONECT 2791 2790 2792 2797                                                      
+CONECT 2792 2791 2793 2803                                                      
+CONECT 2793 2792 2804 2805                                                      
+CONECT 2794 2795 2805                                                           
+CONECT 2795 2794 2796 2806                                                      
+CONECT 2796 2795 2808                                                           
+CONECT 2797 2791 2798 2800                                                      
+CONECT 2798 2797 2802 2818                                                      
+CONECT 2799 2800 2816 2817                                                      
+CONECT 2800 2797 2799 2801                                                      
+CONECT 2801 2800 2815                                                           
+CONECT 2802 2798                                                                
+CONECT 2803 2792                                                                
+CONECT 2804 2789 2793 2814                                                      
+CONECT 2805 2793 2794                                                           
+CONECT 2806 2795 2807 2814                                                      
+CONECT 2807 2788 2806                                                           
+CONECT 2808 2787 2788 2796                                                      
+CONECT 2809 2787                                                                
+CONECT 2810 1448 2786                                                           
+CONECT 2811 2789 2812                                                           
+CONECT 2812 2811 2813                                                           
+CONECT 2813 2812 2814                                                           
+CONECT 2814 2804 2806 2813                                                      
+CONECT 2815 2801 2816                                                           
+CONECT 2816 2799 2815                                                           
+CONECT 2817 2799 2818                                                           
+CONECT 2818 2798 2817                                                           
+CONECT 2819 2694                                                                
+CONECT 2824 2694                                                                
+CONECT 2832 2694                                                                
+CONECT 2839 2694                                                                
+CONECT 2877 2757                                                                
+CONECT 2878 2757                                                                
+CONECT 2880 2757                                                                
+CONECT 2882 2757                                                                
