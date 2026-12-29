@@ -44,29 +44,24 @@ def read_cdr_file(file):
 
 def generate_foldx_arg(pdb_file, command, output_dir=None):
 
-    pdb_file = os.path.abspath(pdb_file)
+    #pdb_file = os.path.abspath(pdb_file)
     pdb_dir = os.path.dirname(pdb_file)
-    pdb_name = os.path.basename(pdb_file)
-
-    cmd_command = [
-        "foldx",
-        "--command={}".format(command),
-        "--pdb={}".format(pdb_name)
-    ]
+  
+ 
+    cmd_command = 'foldx --command="{}" --pdb="{}"'.format(
+        command,
+        pdb_file
+    )
 
     if output_dir is not None:
 
-        output_dir = os.path.abspath(output_dir)
+        #output_dir = os.path.abspath(output_dir)
 
-        cmd_command.append(
-            "--output-dir={}".format(output_dir)
-        )
+        cmd_command += ' --output-dir="{}"'.format(output_dir)
 
-    compiled = subprocess.list2cmdline(cmd_command)
+    #compiled = subprocess.list2cmdline(cmd_command)
 
-    print(compiled)
-
-    return compiled
+    return cmd_command
     
 
 # define CDRs for antibody preservation
@@ -112,18 +107,17 @@ def aggrescan3d_am(pdb, output_folder, exclude=None,
     
     am_argument = generate_am_argument(exclude, n_residues, n_cores, chain)
 
-    command = [
-        "aggrescan",
-        "-i", pdb,
-        "-w", output_folder,
-        "-am", am_argument,
-        "-v", str(verbosity)
-    ]
-
+    command = 'aggrescan -i "{}" -w "{}" -am "{}" -f -v {}'.format(
+        pdb,
+        output_folder,
+        am_argument,
+        verbosity
+    )
+    
     print("Executing:")
-    print(subprocess.list2cmdline(command))
+    print(command)
 
-    return subprocess.list2cmdline(command)
+    return command
 
 def get_ntop(mut_csv, n=5):
 
@@ -470,47 +464,118 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
     if type(exclude) != str:
         raise TypeError("'exclude' must be the path to a .csv file.")
 
-    assert os.path.isdir(work_dir), "No directory {} found.".format(work_dir)
+    # Include assert work dir
 
     work_abs = os.path.abspath(work_dir)
     pdb_abs = os.path.join(work_abs, pdb)
+
+    # define work dir
+    os.chdir(work_abs)
     
+    cwd = os.getcwd()
+
     #--------------------------------------
     # 1) Generate a repaired pdb structure
     #--------------------------------------
 
-    repair_cmd = generate_foldx_arg(pdb_abs, "RepairPDB", work_abs)
+    repaired_dir = "og_Repaired"
 
-    subprocess.check_call(repair_cmd)
+    if not os.path.isdir(repaired_dir):
+        os.mkdir(repaired_dir)
 
-    repaired_name = pdb.split(".")[0] + "Repaired.pdb"
+    assert os.path.isdir(repaired_dir), "Directory for repaired structure repository not created"
+
+    repair_cmd = generate_foldx_arg(pdb, "RepairPDB",repaired_dir)
+
+    print("Executing og structure repairment\n{}".format(repair_cmd))
+
+    # Verify work dir
+    print("Work directory is: {}".format(os.getcwd()))
+
+    process = subprocess.Popen(
+        repair_cmd,
+        shell=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT
+    )
+
+    output, _ = process.communicate()
+
+    if process.returncode != 0:
+        raise subprocess.CalledProcessError(
+            process.returncode,
+            repair_cmd
+        )
+
+    #print(output)
+    print("Exit code: {}\n".format(process.returncode))
+
+    repaired_name = pdb.split(".")[0] + "_Repair.pdb"
+
+    full_repaired_path = os.path.join(repaired_dir, repaired_name)
 
     #--------------------------------------
-    # 2) Fetch CDRs from csv file
+    # 2) Automatic Mutation Sampling
     #--------------------------------------
 
+    # fetch CDR folders, if any
     if exclude!=None:
         exclude_abs = os.path.join(work_abs, exclude)
+        print(exclude_abs)
         cdrs = read_cdr_file(exclude_abs)
-    
+            
     else:
         cdrs = None
           
-    # Run multiple automatic mutation sampling
+    # Run multiple automatic mutation samplin
+    screen_output_dir = "Static_screening"
 
-    screen_output_dir = os.path.join(work_abs, "Static_screening") 
+    # Check work dir
+    if os.getcwd() != cwd:
+        os.chdir(work_abs)
+    
+    if not os.path.isdir(screen_output_dir):
+        os.mkdir(screen_output_dir)
 
-    mut_screen_arg = aggrescan3d_am(pdb=repaired_name, 
+    # check if file has content and, if so, empty it!!!!!
+
+    mut_screen_arg = aggrescan3d_am(pdb=full_repaired_path, 
                                     exclude=cdrs, 
                                     output_folder=screen_output_dir, 
                                     chain=chain, 
                                     n_cores=n_cores, 
                                     n_residues=n_residues)
 
-    subprocess.check_call(mut_screen_arg) # run screening for increased stability (non-dynamic)
+    # run screening for increased stability (non-dynamic)
+    process_am = subprocess.Popen(
+        mut_screen_arg,
+        shell=True,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.STDOUT
+    )
+
+    output, _ = process_am.communicate()
+
+    if process_am.returncode != 0:
+        raise subprocess.CalledProcessError(
+            process_am.returncode,
+            mut_screen_arg
+        )
+
+    #print(output)
+    print("Exit code: {}\n".format)
+
+    #--------------------------------------
+    # 3) Dynamic Assessment of Top n Mutants
+    #--------------------------------------
 
     print("Running residue screening for {}...".format(pdb))
-    
+
+    # mkdir to create a folder for dumping results
+    # correct cmd making
+    # run with Popen()
+
+    # Verify desired settings
     print("""Current settings: \n
           n_residues: {}\n
           n_cores: {}\n
@@ -522,7 +587,8 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
               n_models
           ))
 
-    mut_sum_path = os.path.join(screen_output_dir, "Mutations_summary")
+    # Fetch static mutation summary assessment
+    mut_sum_path = os.path.join(screen_output_dir, "Mutations_summary.csv")
 
     if not os.path.isfile(mut_sum_path):
         raise IOError(
@@ -531,6 +597,7 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
 
     mut_sum = get_ntop(mut_sum_path, n=n) # list with top n mutations
 
+    # Run dynamic mode for each mutation
     dynamic_output_paths = list()
 
     # run dynamic assessment for each of the top n mutations
