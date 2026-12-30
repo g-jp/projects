@@ -13,5 +13,9 @@ This pipeline was design to use Aggrescan3D and FoldX funcitonalities in order t
 - networkx
 
 
+https://zenodo.org/record/8393343/files/CalphaBasedModel.ckpt?utm_source=chatgpt.com
+
+https://zenodo.org/record/8393343/files/CalphaSCModel.ckpt?utm_source=chatgpt.com
+
 
 Author: João Oliveira
