@@ -123,24 +123,20 @@ def get_ntop(mut_csv, n=5):
 
     # check for file separator
     with open(mut_csv) as fh:
-        for line in fh:
-            line_dotcomma = line.split(";")
-            if len(line_dotcomma) == 1:
-                continue
-            else:
-                sep = ";"
-            
-            line_comma = line.split(",")
-            if len(line_comma) == 1:
-                continue
-            else:
-                sep = ","
-            
-            line_t = line.split("\t")
-            if len(line_t) == 1:
-                continue
-            else:
-                sep = "\t"
+    
+        line = fh.readline()
+
+        line_dotcomma = line.split(";")
+        if len(line_dotcomma) != 1:
+            sep = ";"
+        
+        line_comma = line.split(",")
+        if len(line_comma) != 1:
+            sep = ","
+        
+        line_t = line.split("\t")
+        if len(line_t) != 1:
+            sep = "\t"
 
     # get mutants from original file
     muts = pd.read_csv(mut_csv, sep=sep)
@@ -170,23 +166,14 @@ def dynamic_for_am(pdb,
 
     print("Executing dynamic mode for listed mutations")
 
-    all_commands = []
+    command = "aggrescan -i {} -w {} -d -f --n_models {} -v {}".format(
+        pdb,
+        output_folder,
+        n_models,
+        verbosity
+    )
 
-    command = [
-        "aggrescan",
-        "-i", pdb,
-        "-w", output_folder,
-        "-d",
-        "-f",
-        "--n_models", str(n_models),
-        "-v", str(verbosity)
-    ]
-
-    compiled = subprocess.list2cmdline(command)
-
-    all_commands.append(compiled)
-
-    return all_commands
+    return command
     
 def assess_structure_foldx(pdb_og_path, pdb_mut_path, output_dir, command="Stability"):
     """Submit the result of a dynamic-mode mutated structure 
@@ -457,12 +444,12 @@ def assess_local_dif(
 def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
                     n_residues=3, n_cores=4, chain='A', 
                     verbosity=4, top_muts=5, n_models=3):
-    
+
     #--------------------------------------
     # 0) Prepare work directory path
     #--------------------------------------
-    if type(exclude) != str:
-        raise TypeError("'exclude' must be the path to a .csv file.")
+    if not isinstance(exclude, str) and exclude is not None:
+        raise TypeError("'exclude' must be the path to a .csv file or None.")
 
     # Include assert work dir
 
@@ -485,12 +472,12 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
 
     assert os.path.isdir(repaired_dir), "Directory for repaired structure repository not created"
 
-    repair_cmd = generate_foldx_arg(pdb, "RepairPDB",repaired_dir)
-
-    print("Executing og structure repairment\n{}".format(repair_cmd))
-
     # Verify work dir
-    print("Work directory is: {}".format(os.getcwd()))
+    print("Work directory is: {}\n".format(os.getcwd()))
+
+    repair_cmd = generate_foldx_arg(pdb, "RepairPDB", repaired_dir)
+
+    print("Executing og structure repairment:\n{}".format(repair_cmd))
 
     process = subprocess.Popen(
         repair_cmd,
@@ -545,6 +532,8 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
                                     chain=chain, 
                                     n_cores=n_cores, 
                                     n_residues=n_residues)
+    
+    print("Executing static mutation screening:\n{}".format(mut_screen_arg))
 
     # run screening for increased stability (non-dynamic)
     process_am = subprocess.Popen(
@@ -555,7 +544,7 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
     )
 
     output, _ = process_am.communicate()
-
+    
     if process_am.returncode != 0:
         raise subprocess.CalledProcessError(
             process_am.returncode,
@@ -563,24 +552,27 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
         )
 
     #print(output)
-    print("Exit code: {}\n".format)
+    print("Exit code: {}\n".format(process_am.returncode))
 
     #--------------------------------------
     # 3) Dynamic Assessment of Top n Mutants
     #--------------------------------------
 
-    print("Running residue screening for {}...".format(pdb))
+    # Check work dir
+    if os.getcwd() != cwd:
+        os.chdir(work_abs)
 
-    # mkdir to create a folder for dumping results
-    # correct cmd making
-    # run with Popen()
+    dynamic_dir = "Dynamic_screening"
+
+    if not os.path.isdir(dynamic_dir):
+        os.mkdir(dynamic_dir)
 
     # Verify desired settings
-    print("""Current settings: \n
+    print("""Current settings for dynamic mode: \n
           n_residues: {}\n
           n_cores: {}\n
           top mutants: {}\n
-          n_models: {}""".format(
+          n_models: {}\n""".format(
               n_residues, 
               n_cores, 
               top_muts, 
@@ -597,20 +589,45 @@ def run_aggregscan_pipeline(pdb, work_dir, n=5, exclude=None,
 
     mut_sum = get_ntop(mut_sum_path, n=n) # list with top n mutations
 
+    mut_sum.append("input")
+
     # Run dynamic mode for each mutation
     dynamic_output_paths = list()
+    
+    print("Executing dynamic mutation screening:")
 
     # run dynamic assessment for each of the top n mutations
     for mutation in mut_sum:
+       
+        dynamic_input = os.path.join(screen_output_dir, "{}.pdb".format(mutation))
+        dynamic_output = os.path.join(dynamic_dir, "{}".format(mutation))
+
+        dynamic_arg = dynamic_for_am(
+            dynamic_input, 
+            dynamic_output, 
+            verbosity=verbosity,
+            n_models=n_models
+        )
+
+        print("\tRunning code for {}:".format(mutation))
+        print("\t{}\n".format(dynamic_arg))
+
+        # run dynamic mode on the mutated structures
+        process_d = subprocess.Popen(
+            dynamic_arg,
+            shell=True,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT
+        )
+
+        output, _ = process_d.communicate()
         
-        dynamic_input = os.path.join(screen_output_dir, mutation, "output.pdb")
-        dynamic_output = os.path.join(work_dir, "{}_dynamic".format(mutation))      
-        dynamic_arg = dynamic_for_am(dynamic_input, dynamic_output, verbosity=verbosity, 
-                       n_models=n_models)
-
-        subprocess.check_call(dynamic_arg) # run dynamic mode on the mutated structures
-
-        print("Runnin dynamic mode for mutation {}...".format(mutation))
+        #print(output)
+        if process_d.returncode != 0:
+            raise subprocess.CalledProcessError(
+                process_d.returncode,
+                dynamic_arg
+            )
 
         dynamic_output_paths.append(dynamic_output)
 

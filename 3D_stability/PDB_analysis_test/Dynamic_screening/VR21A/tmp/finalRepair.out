@@ -1,0 +1,2112 @@
+   ********************************************
+   ***                                      ***
+   ***             FoldX 5.1 (c)            ***
+   ***                                      ***
+   ***     code by the FoldX Consortium     ***
+   ***                                      ***
+   ***     Jesper Borg, Frederic Rousseau   ***
+   ***    Joost Schymkowitz, Luis Serrano   ***
+   ***    Peter Vanhee, Erik Verschueren    ***
+   ***     Lies Baeten, Javier Delgado      ***
+   ***       and Francois Stricher          ***
+   *** and any other of the 9! permutations ***
+   ***   based on an original concept by    ***
+   ***   Raphael Guerois and Luis Serrano   ***
+   ********************************************
+
+Start RepairPDB >>>
+
+1 models read: input.pdb
+Repair will take all residues into account
+wild type
+
+BackHbond       =               -30.13
+SideHbond       =               -12.03
+Energy_VdW      =               -51.02
+Electro         =               -3.25
+Energy_SolvP    =               72.31
+Energy_SolvH    =               -67.03
+Energy_vdwclash =               7.67
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.70
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.15
+
+Flipping HNQ
+
+BackHbond       =               -30.13
+SideHbond       =               -12.03
+Energy_VdW      =               -51.02
+Electro         =               -3.25
+Energy_SolvP    =               72.31
+Energy_SolvH    =               -67.03
+Energy_vdwclash =               7.67
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.70
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.15
+
+Now optimizing Residue META1
+Optimize Residue ID= META1
+
+BackHbond       =               -30.13
+SideHbond       =               -12.03
+Energy_VdW      =               -51.02
+Electro         =               -3.25
+Energy_SolvP    =               72.31
+Energy_SolvH    =               -67.03
+Energy_vdwclash =               7.67
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.70
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.15
+
+Now optimizing Residue THRA2
+Optimize Residue ID= THRA2
+
+BackHbond       =               -30.13
+SideHbond       =               -12.03
+Energy_VdW      =               -51.02
+Electro         =               -3.25
+Energy_SolvP    =               72.31
+Energy_SolvH    =               -67.03
+Energy_vdwclash =               7.67
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.70
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.15
+
+Now optimizing Residue LYSA4
+Optimize Residue ID= LYSA4
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.25
+Energy_SolvP    =               72.32
+Energy_SolvH    =               -67.03
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.70
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.14
+
+Now optimizing Residue LYSA10
+Optimize Residue ID= LYSA10
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue THRA11
+Optimize Residue ID= THRA11
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue LEUA12
+Optimize Residue ID= LEUA12
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue LYSA13
+Optimize Residue ID= LYSA13
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue GLUA15
+Optimize Residue ID= GLUA15
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue THRA16
+Optimize Residue ID= THRA16
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue THRA17
+Optimize Residue ID= THRA17
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue THRA18
+Optimize Residue ID= THRA18
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue GLUA19
+Optimize Residue ID= GLUA19
+
+BackHbond       =               -30.15
+SideHbond       =               -12.03
+Energy_VdW      =               -51.03
+Electro         =               -3.26
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.67
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.12
+
+Now optimizing Residue ARGA21
+Optimize Residue ID= ARGA21
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue ASPA22
+Optimize Residue ID= ASPA22
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue THRA25
+Optimize Residue ID= THRA25
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue GLUA27
+Optimize Residue ID= GLUA27
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue LYSA28
+Optimize Residue ID= LYSA28
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue VALA29
+Optimize Residue ID= VALA29
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue PHEA30
+Optimize Residue ID= PHEA30
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue LYSA31
+Optimize Residue ID= LYSA31
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.33
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.51
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue GLNA32
+Optimize Residue ID= GLNA32
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.34
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue TYRA33
+Optimize Residue ID= TYRA33
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.34
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue ASNA35
+Optimize Residue ID= ASNA35
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.34
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue ASPA36
+Optimize Residue ID= ASPA36
+
+BackHbond       =               -30.15
+SideHbond       =               -12.06
+Energy_VdW      =               -51.04
+Electro         =               -3.27
+Energy_SolvP    =               72.34
+Energy_SolvH    =               -67.05
+Energy_vdwclash =               7.66
+energy_torsion  =               4.50
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.11
+
+Now optimizing Residue ASNA37
+Optimize Residue ID= ASNA37
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue ASPA40
+Optimize Residue ID= ASPA40
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue GLUA42
+Optimize Residue ID= GLUA42
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue THRA44
+Optimize Residue ID= THRA44
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue TYRA45
+Optimize Residue ID= TYRA45
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue ASPA46
+Optimize Residue ID= ASPA46
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue ASPA47
+Optimize Residue ID= ASPA47
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue THRA49
+Optimize Residue ID= THRA49
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue LYSA50
+Optimize Residue ID= LYSA50
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue THRA51
+Optimize Residue ID= THRA51
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue THRA53
+Optimize Residue ID= THRA53
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue VALA54
+Optimize Residue ID= VALA54
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue THRA55
+Optimize Residue ID= THRA55
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Now optimizing Residue GLUA56
+Optimize Residue ID= GLUA56
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Optimized
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.66
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.45
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.09
+
+Residue META1 has high Energy, we mutate it to itself
+Repair Residue ID= META1
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue THRA2 has high Energy, we mutate it to itself
+Repair Residue ID= THRA2
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue LYSA4 has high Energy, we mutate it to itself
+Repair Residue ID= LYSA4
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.27
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue LYSA10 has high Energy, we mutate it to itself
+Repair Residue ID= LYSA10
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue THRA11 has high Energy, we mutate it to itself
+Repair Residue ID= THRA11
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue LEUA12 has high Energy, we mutate it to itself
+Repair Residue ID= LEUA12
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue LYSA13 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingLYSA13
+Repair Residue ID= LYSA13
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue GLUA15 has high Energy, we mutate it to itself
+Repair Residue ID= GLUA15
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue THRA16 has high Energy, we mutate it to itself
+Repair Residue ID= THRA16
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue THRA17 has high Energy, we mutate it to itself
+Repair Residue ID= THRA17
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue THRA18 has high Energy, we mutate it to itself
+Repair Residue ID= THRA18
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue GLUA19 has high Energy, we mutate it to itself
+Repair Residue ID= GLUA19
+
+BackHbond       =               -30.14
+SideHbond       =               -12.05
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue ARGA21 has high Energy, we mutate it to itself
+Repair Residue ID= ARGA21
+
+BackHbond       =               -30.14
+SideHbond       =               -12.06
+Energy_VdW      =               -51.05
+Electro         =               -3.28
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.06
+Energy_vdwclash =               7.67
+energy_torsion  =               4.48
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.46
+Entropy_mainc   =               84.71
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.08
+
+Residue ASPA22 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingASPA22
+Repair Residue ID= ASPA22
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.36
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.36
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue THRA25 has high Energy, we mutate it to itself
+Repair Residue ID= THRA25
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.36
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.36
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue GLUA27 has high Energy, we mutate it to itself
+Repair Residue ID= GLUA27
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.36
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.36
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue LYSA28 has high Energy, we mutate it to itself
+Repair Residue ID= LYSA28
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.36
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.36
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue VALA29 has high Energy, we mutate it to itself
+Repair Residue ID= VALA29
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.36
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.36
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue PHEA30 has high Energy, we mutate it to itself
+Repair Residue ID= PHEA30
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.36
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.36
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue LYSA31 has high Energy, we mutate it to itself
+Repair Residue ID= LYSA31
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.36
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.36
+Entropy_sidec   =               23.43
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue GLNA32 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingGLNA32
+Repair Residue ID= GLNA32
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue TYRA33 has high Energy, we mutate it to itself
+Repair Residue ID= TYRA33
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue ASNA35 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingASNA35
+Repair Residue ID= ASNA35
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue ASPA36 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingASPA36
+Repair Residue ID= ASPA36
+
+BackHbond       =               -30.16
+SideHbond       =               -12.03
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.46
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.05
+
+Residue ASNA37 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingASNA37
+Repair Residue ID= ASNA37
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue ASPA40 has high Energy, we mutate it to itself
+Repair Residue ID= ASPA40
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue GLUA42 has high Energy, we mutate it to itself
+Repair Residue ID= GLUA42
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue THRA44 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingTHRA44
+Repair Residue ID= THRA44
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue TYRA45 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingTYRA45
+Repair Residue ID= TYRA45
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue ASPA46 has high Energy, we mutate it to itself
+Repair Residue ID= ASPA46
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue ASPA47 has high Energy, we mutate it to itself
+Repair Residue ID= ASPA47
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue THRA49 has high Energy, we mutate it to itself
+Repair Residue ID= THRA49
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue LYSA50 has high Energy, we mutate it to itself
+Repair Residue ID= LYSA50
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue THRA51 has high Energy, we mutate it to itself
+Repair Residue ID= THRA51
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue THRA53 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingTHRA53
+Repair Residue ID= THRA53
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue VALA54 has high Energy, we mutate it to itself
+Repair Residue ID= VALA54
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue THRA55 has high Energy, we mutate it to itself
+We optimize, instead of self-mutatingTHRA55
+Repair Residue ID= THRA55
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Residue GLUA56 has high Energy, we mutate it to itself
+Repair Residue ID= GLUA56
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+Repaired
+
+BackHbond       =               -30.15
+SideHbond       =               -12.02
+Energy_VdW      =               -51.06
+Electro         =               -3.26
+Energy_SolvP    =               72.35
+Energy_SolvH    =               -67.09
+Energy_vdwclash =               7.70
+energy_torsion  =               4.43
+backbone_vdwclash=              39.35
+Entropy_sidec   =               23.42
+Entropy_mainc   =               84.72
+water bonds     =               0.00
+helix dipole    =               0.00
+loop_entropy    =               0.00
+cis_bond        =               0.00
+disulfide       =               0.00
+kn electrostatic=               0.00
+partial covalent interactions = 0.00
+Energy_Ionisation =             0.00
+Entropy Complex =               0.00
+-----------------------------------------------------------
+Total          = 				  29.04
+
+End of Repair
+Output PDB ./input_Repair.pdb
+Your file run OK
+End time of FoldX: Wed Dec 30 14:25:32 2026
+Total time spend: 18.30 seconds.
+Cleaning RepairPDB...DONE

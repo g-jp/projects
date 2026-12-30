@@ -1,0 +1,13 @@
+Aggrescan encountered an error and it wasn't one we were expecting. 
+Please see the the following Traceback, perhaps it will be helpfull in understanding what happened.
+We would be grateful if you reported the incident to one of the authors so we can correct the error.
+Traceback (most recent call last):
+  File "C:\Users\jpedr\anaconda3\envs\aggrescan3d\lib\site-packages\aggrescan\__main__.py", line 37, in run_program
+    a.run_job()
+  File "C:\Users\jpedr\anaconda3\envs\aggrescan3d\lib\site-packages\aggrescan\newRunJob.py", line 113, in run_job
+    foldx_loc=self.foldx, distance=self.distance)
+  File "C:\Users\jpedr\anaconda3\envs\aggrescan3d\lib\site-packages\aggrescan\auto_mutation.py", line 44, in run_auto_mutation
+    base_avg_score=avg_score)
+  File "C:\Users\jpedr\anaconda3\envs\aggrescan3d\lib\site-packages\aggrescan\auto_mutation.py", line 142, in _analyze_results
+    with open(os.path.join(work_dir, output_file), "w") as f:
+IOError: [Errno 13] Permission denied: 'c:\\Users\\jpedr\\projects\\3D_stability\\PDB_analysis_test\\Static_screening\\Mutations_summary.csv'
